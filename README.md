@@ -2,7 +2,7 @@ Hi, I'm Maksim. I'm an MSc student at NUS School of Computing and a SPAR Researc
 
 Most of my experiments look at how covert behaviors (e.g. code backdoors, reward hacking, masked internal states) show up in model weights and activations, and where black-box monitors vs white-box probes actually hold up or break in edge cases. A lot of my ongoing research lives in private repos for now, and I release public code, datasets, and checkpoints as projects wrap up.
 
-[Website](https://thylinao1.github.io) | [CV](https://thylinao1.github.io/Maksim_Silchenko_CV.pdf) | [Hugging Face](https://huggingface.co/thylinao) | [LessWrong](https://www.lesswrong.com/users/thylinao1) | [Substack](https://thylinao.substack.com) | [LinkedIn](https://www.linkedin.com/in/maksimsilchenko/)
+[Website](https://thylinao1.github.io) | [CV](https://thylinao1.github.io/Maksim_Silchenko_CV.pdf) | [Google Scholar](https://scholar.google.com/citations?user=yYLTkjgAAAAJ) | [Hugging Face](https://huggingface.co/thylinao) | [LessWrong](https://www.lesswrong.com/users/thylinao1) | [Substack](https://thylinao.substack.com) | [LinkedIn](https://www.linkedin.com/in/maksimsilchenko/)
 
 **Selected public repos & releases**
 - [probe-code-backdoors](https://github.com/thylinao1/probe-code-backdoors): linear probes vs thinking monitors on hidden code backdoors (TARA 1st place), with [24 Parquet configs, 18.9 GB of activations, and Qwen3.8-27B LoRA checkpoints on Hugging Face](https://huggingface.co/collections/thylinao/code-backdoors-linear-probes-vs-thinking-monitors) plus `inspect_ai` monitor evals.
